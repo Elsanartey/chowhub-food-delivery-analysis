@@ -18,6 +18,7 @@ then connected Python to the same database to clean and visualise the results.
 | `charts/` | Six charts used in the presentation |
 
 ## Key findings
+![Slower deliveries get lower ratings](charts/02_delivery_time_vs_rating.png)
 
 - **Strong growth:** food sales rose about 138% from January to December 2025 (295,714.80 total from 13,910 delivered orders).
 - **Slow deliveries cost ratings:** average rating falls from 4.84 (under 30 min) to 3.26 (60+ min).
