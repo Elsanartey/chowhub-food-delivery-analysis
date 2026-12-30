@@ -1,6 +1,7 @@
 # ChowHub Food Delivery Analysis (2025)
 
 **Author:** Elsa Nartey
+
 **Tools:** PostgreSQL · pgAdmin · Python (pandas, Matplotlib, SQLAlchemy) · Jupyter
 
 ## Overview
